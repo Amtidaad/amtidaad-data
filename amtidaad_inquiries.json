@@ -18,10 +18,10 @@
       "remarks": "Correct SO No. S09895",
       "quotNo": "9895",
       "quotValue": 45617.25,
-      "securedValue": 45617.25,
+      "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T09:33:24.567Z"
+      "lastUpdatedAt": "2026-12-07T09:33:45.001Z"
     },
     {
       "id": "INQ-0480",
@@ -10816,6 +10816,15 @@
       "to": null,
       "remarks": "",
       "user": "Admin",
+      "timestamp": "2026-12-07T09:33:45.002Z"
+    },
+    {
+      "inquiryId": "INQ-0481",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
       "timestamp": "2026-12-07T09:33:24.567Z"
     },
     {
@@ -15299,15 +15308,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T08:27:08.032Z"
-    },
-    {
-      "inquiryId": "INQ-0167",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:30:19.450Z"
     }
   ]
 }
