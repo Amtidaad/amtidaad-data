@@ -1,6 +1,29 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0483",
+      "client": "Stratum Owners Association Management SERVICES LLC",
+      "project": "Grosvenor Business Tower",
+      "phone": "+97144356440",
+      "email": "Contracts1@stratum.ae",
+      "date": "2026-01-10",
+      "location": "",
+      "service": "Other",
+      "source": "WhatsApp",
+      "assigned": "Estimation Team",
+      "status": "quotation",
+      "quotDate": "2026-01-10",
+      "followup": "",
+      "scope": "RECTIFICATION",
+      "remarks": "Correct SO No. S09978",
+      "quotNo": "9978",
+      "quotValue": 1155,
+      "securedValue": null,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-07T10:09:44.558Z"
+    },
+    {
       "id": "INQ-0482",
       "client": "Stratum Owners Association Management SERVICES LLC",
       "project": "Al Marsoumi Building",
@@ -10833,6 +10856,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0483",
+      "action": "created",
+      "from": null,
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T10:09:44.558Z"
+    },
+    {
       "inquiryId": "INQ-0482",
       "action": "created",
       "from": null,
@@ -15322,15 +15354,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T11:47:58.098Z"
-    },
-    {
-      "inquiryId": "INQ-0275",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T11:05:31.884Z"
     }
   ]
 }
