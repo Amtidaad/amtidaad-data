@@ -1,6 +1,29 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0482",
+      "client": "Stratum Owners Association Management SERVICES LLC",
+      "project": "Al Marsoumi Building",
+      "phone": "+97144356440",
+      "email": "Contracts1@stratum.ae",
+      "date": "2026-11-12",
+      "location": "International City 2",
+      "service": "Other",
+      "source": "WhatsApp",
+      "assigned": "Estimation Team",
+      "status": "quotation",
+      "quotDate": "2026-11-12",
+      "followup": "",
+      "scope": "RECTIFICATION",
+      "remarks": "Correct SO No. S0",
+      "quotNo": "9958",
+      "quotValue": 62338.5,
+      "securedValue": null,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-07T10:04:43.741Z"
+    },
+    {
       "id": "INQ-0481",
       "client": "Stratum Owners Association Management SERVICES LLC",
       "project": "KAPPA ACCA 4",
@@ -10810,6 +10833,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0482",
+      "action": "created",
+      "from": null,
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T10:04:43.742Z"
+    },
+    {
       "inquiryId": "INQ-0481",
       "action": "edited",
       "from": null,
@@ -15299,15 +15331,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T11:05:31.884Z"
-    },
-    {
-      "inquiryId": "INQ-0274",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T08:27:08.032Z"
     }
   ]
 }
