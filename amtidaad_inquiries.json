@@ -961,10 +961,10 @@
       "remarks": "Correct SO: S10176",
       "quotNo": "0176",
       "quotValue": 666750,
-      "securedValue": null,
+      "securedValue": 666750,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T09:08:03.036Z"
+      "lastUpdatedAt": "2026-12-07T09:10:37.732Z"
     },
     {
       "id": "INQ-0438",
@@ -10787,6 +10787,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0439",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:10:37.732Z"
+    },
+    {
       "inquiryId": "INQ-0441",
       "action": "status_change",
       "from": "quotation",
@@ -15273,15 +15282,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:29:32.634Z"
-    },
-    {
-      "inquiryId": "INQ-0188",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T05:29:32.634Z"
