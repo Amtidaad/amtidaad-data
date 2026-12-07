@@ -908,17 +908,17 @@
       "service": "AMC - Fire Alarm",
       "source": "WhatsApp",
       "assigned": "",
-      "status": "quotation",
+      "status": "awarded",
       "quotDate": "2026-11-06",
       "followup": "",
       "scope": "AMC of Fire Alarm System",
       "remarks": "Correct SO NO. S10179",
       "quotNo": "0179",
-      "quotValue": 15750,
-      "securedValue": null,
+      "quotValue": 10500,
+      "securedValue": 10500,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-11-18T12:21:11.465Z"
+      "lastUpdatedAt": "2026-12-07T09:10:28.566Z"
     },
     {
       "id": "INQ-0440",
@@ -10787,6 +10787,24 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0441",
+      "action": "status_change",
+      "from": "quotation",
+      "to": "awarded",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:10:28.566Z"
+    },
+    {
+      "inquiryId": "INQ-0441",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:10:28.566Z"
+    },
+    {
       "inquiryId": "INQ-0439",
       "action": "edited",
       "from": null,
@@ -15267,24 +15285,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T05:29:32.634Z"
-    },
-    {
-      "inquiryId": "INQ-0196",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:28:28.071Z"
-    },
-    {
-      "inquiryId": "INQ-0196",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:28:28.071Z"
     }
   ]
 }
