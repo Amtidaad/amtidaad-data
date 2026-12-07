@@ -1,6 +1,29 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0481",
+      "client": "Stratum Owners Association Management SERVICES LLC",
+      "project": "KAPPA ACCA 4",
+      "phone": "+97144356440",
+      "email": "Contracts1@stratum.ae",
+      "date": "2026-12-07",
+      "location": "",
+      "service": "Other",
+      "source": "WhatsApp",
+      "assigned": "Estimation Team",
+      "status": "quotation",
+      "quotDate": "2026-09-19",
+      "followup": "",
+      "scope": "RECTIFICATION",
+      "remarks": "Correct SO No. S09895",
+      "quotNo": "9895",
+      "quotValue": 45617.25,
+      "securedValue": 45617.25,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-07T09:33:03.787Z"
+    },
+    {
       "id": "INQ-0480",
       "client": "GLD Spectrum General Trading LLC",
       "project": "GLD Spectrum General Trading LLC",
@@ -10787,6 +10810,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0481",
+      "action": "created",
+      "from": null,
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:33:03.787Z"
+    },
+    {
       "inquiryId": "INQ-0439",
       "action": "edited",
       "from": null,
@@ -15276,15 +15308,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T05:30:19.450Z"
-    },
-    {
-      "inquiryId": "INQ-0188",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:29:32.634Z"
     }
   ]
 }
