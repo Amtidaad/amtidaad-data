@@ -1,6 +1,29 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0484",
+      "client": "Stratum Owners Association Management SERVICES LLC",
+      "project": "Chaimaa Avenue 2, JVC",
+      "phone": "+97144356440",
+      "email": "Contracts1@stratum.ae",
+      "date": "2026-12-09",
+      "location": "",
+      "service": "Other",
+      "source": "WhatsApp",
+      "assigned": "Estimation Team",
+      "status": "lost",
+      "quotDate": "",
+      "followup": "",
+      "scope": "RECTIFICATION",
+      "remarks": "Correct So No. S09833",
+      "quotNo": "9833",
+      "quotValue": 22050,
+      "securedValue": null,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-07T10:17:26.805Z"
+    },
+    {
       "id": "INQ-0483",
       "client": "Stratum Owners Association Management SERVICES LLC",
       "project": "Grosvenor Business Tower",
@@ -10856,6 +10879,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0484",
+      "action": "created",
+      "from": null,
+      "to": "lost",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T10:17:26.805Z"
+    },
+    {
       "inquiryId": "INQ-0483",
       "action": "created",
       "from": null,
@@ -15342,15 +15374,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T11:47:58.098Z"
-    },
-    {
-      "inquiryId": "INQ-0241",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T11:47:58.098Z"
