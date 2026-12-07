@@ -6,7 +6,7 @@
       "project": "KAPPA ACCA 4",
       "phone": "+97144356440",
       "email": "Contracts1@stratum.ae",
-      "date": "2026-12-07",
+      "date": "2026-09-19",
       "location": "",
       "service": "Other",
       "source": "WhatsApp",
@@ -21,7 +21,7 @@
       "securedValue": 45617.25,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T09:33:03.787Z"
+      "lastUpdatedAt": "2026-12-07T09:33:24.567Z"
     },
     {
       "id": "INQ-0480",
@@ -10811,6 +10811,15 @@
   "auditLog": [
     {
       "inquiryId": "INQ-0481",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:33:24.567Z"
+    },
+    {
+      "inquiryId": "INQ-0481",
       "action": "created",
       "from": null,
       "to": "quotation",
@@ -15296,15 +15305,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T05:30:19.450Z"
-    },
-    {
-      "inquiryId": "INQ-0167",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T05:30:19.450Z"
