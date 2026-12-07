@@ -954,7 +954,7 @@
       "service": "Other",
       "source": "Email",
       "assigned": "Estimation Team",
-      "status": "quotation",
+      "status": "awarded",
       "quotDate": "2026-11-05",
       "followup": "",
       "scope": "Rectification",
@@ -964,7 +964,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-11-18T12:35:17.569Z"
+      "lastUpdatedAt": "2026-12-07T09:03:45.068Z"
     },
     {
       "id": "INQ-0438",
@@ -10787,6 +10787,24 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0439",
+      "action": "status_change",
+      "from": "quotation",
+      "to": "awarded",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:03:45.068Z"
+    },
+    {
+      "inquiryId": "INQ-0439",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-07T09:03:45.068Z"
+    },
+    {
       "inquiryId": "INQ-0473",
       "action": "edited",
       "from": null,
@@ -15267,24 +15285,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T05:27:30.585Z"
-    },
-    {
-      "inquiryId": "INQ-0271",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-15T12:59:26.475Z"
-    },
-    {
-      "inquiryId": "INQ-0272",
-      "action": "created",
-      "from": null,
-      "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-15T12:59:13.387Z"
     }
   ]
 }
