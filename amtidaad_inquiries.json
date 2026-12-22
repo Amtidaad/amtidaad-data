@@ -12,16 +12,16 @@
       "source": "WhatsApp",
       "assigned": "Estimation Team",
       "status": "lost",
-      "quotDate": "",
-      "followup": "",
+      "quotDate": "2026-12-22",
+      "followup": "2026-12-25",
       "scope": "RECTIFICATION",
       "remarks": "Correct So No. S09833",
       "quotNo": "9833",
       "quotValue": 22050,
       "securedValue": null,
       "createdBy": "Admin",
-      "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T10:17:26.805Z"
+      "lastUpdatedBy": "BD Executive",
+      "lastUpdatedAt": "2026-12-22T11:48:51.108Z"
     },
     {
       "id": "INQ-0483",
@@ -10880,6 +10880,15 @@
   "auditLog": [
     {
       "inquiryId": "INQ-0484",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "BD Executive",
+      "timestamp": "2026-12-22T11:48:51.108Z"
+    },
+    {
+      "inquiryId": "INQ-0484",
       "action": "created",
       "from": null,
       "to": "lost",
@@ -15368,15 +15377,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T11:50:09.787Z"
-    },
-    {
-      "inquiryId": "INQ-0241",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T11:47:58.098Z"
     }
   ]
 }
