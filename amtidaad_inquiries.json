@@ -10,9 +10,16 @@
       "location": "",
       "service": "Other",
       "source": "WhatsApp",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "2026-12-22",
+      "followups": [
+        {
+          "date": "2026-12-25",
+          "note": "",
+          "done": false
+        }
+      ],
       "followup": "2026-12-25",
       "scope": "RECTIFICATION",
       "remarks": "Correct So No. S09833",
@@ -20,8 +27,8 @@
       "quotValue": 22050,
       "securedValue": null,
       "createdBy": "Admin",
-      "lastUpdatedBy": "BD Executive",
-      "lastUpdatedAt": "2026-12-22T11:50:07.324Z"
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-22T12:31:11.993Z"
     },
     {
       "id": "INQ-0483",
@@ -10884,6 +10891,15 @@
       "from": null,
       "to": null,
       "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-22T12:31:11.993Z"
+    },
+    {
+      "inquiryId": "INQ-0484",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
       "user": "BD Executive",
       "timestamp": "2026-12-22T11:50:07.324Z"
     },
@@ -15368,15 +15384,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T12:09:54.119Z"
-    },
-    {
-      "inquiryId": "INQ-0276",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T11:50:50.766Z"
     }
   ]
 }
