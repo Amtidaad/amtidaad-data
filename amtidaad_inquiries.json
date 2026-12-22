@@ -104,16 +104,16 @@
       "source": "Email",
       "assigned": "Estimation Team",
       "status": "quotation",
-      "quotDate": "",
-      "followup": "",
+      "quotDate": "2026-12-15",
+      "followup": "2026-12-21",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S10260",
       "quotNo": "0260",
       "quotValue": 12626.25,
       "securedValue": null,
       "createdBy": "Admin",
-      "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-11-26T11:37:42.661Z"
+      "lastUpdatedBy": "BD Executive",
+      "lastUpdatedAt": "2026-12-22T11:49:26.530Z"
     },
     {
       "id": "INQ-0479",
@@ -10879,6 +10879,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0480",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "BD Executive",
+      "timestamp": "2026-12-22T11:49:26.530Z"
+    },
+    {
       "inquiryId": "INQ-0484",
       "action": "edited",
       "from": null,
@@ -15368,15 +15377,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T11:50:39.964Z"
-    },
-    {
-      "inquiryId": "INQ-0276",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T11:50:09.787Z"
     }
   ]
 }
