@@ -1,6 +1,30 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0485",
+      "client": "VITA VELAZZO COMPANY FZE LLC",
+      "project": "RAK",
+      "phone": "+971 50 889 2445",
+      "email": "connect@vitavelazzo.com",
+      "date": "2026-12-23",
+      "location": "Ajman",
+      "service": "Fire Extinguisher Refilling",
+      "source": "WhatsApp",
+      "assigned": "Estimation Team",
+      "status": "quotation",
+      "quotDate": "",
+      "followups": [],
+      "followup": "",
+      "scope": "",
+      "remarks": "Correct SO No. S10376",
+      "quotNo": "0376",
+      "quotValue": 5670,
+      "securedValue": null,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-23T11:24:45.791Z"
+    },
+    {
       "id": "INQ-0484",
       "client": "Stratum Owners Association Management SERVICES LLC",
       "project": "Chaimaa Avenue 2, JVC",
@@ -10886,6 +10910,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0485",
+      "action": "created",
+      "from": null,
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-23T11:24:45.791Z"
+    },
+    {
       "inquiryId": "INQ-0484",
       "action": "edited",
       "from": null,
@@ -15372,15 +15405,6 @@
       "action": "status_change",
       "from": "quotation",
       "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T12:09:54.119Z"
-    },
-    {
-      "inquiryId": "INQ-0243",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-16T12:09:54.119Z"
