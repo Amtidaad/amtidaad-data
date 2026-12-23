@@ -13,8 +13,34 @@
       "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-25",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2026-12-29",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-02",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-06",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-10",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-25",
       "scope": "",
       "remarks": "Correct SO No. S10376",
       "quotNo": "0376",
@@ -22,7 +48,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-23T11:24:45.791Z"
+      "lastUpdatedAt": "2026-12-23T11:25:33.394Z"
     },
     {
       "id": "INQ-0484",
@@ -10911,6 +10937,15 @@
   "auditLog": [
     {
       "inquiryId": "INQ-0485",
+      "action": "followups",
+      "from": null,
+      "to": null,
+      "remarks": "0/5 done",
+      "user": "Admin",
+      "timestamp": "2026-12-23T11:25:33.394Z"
+    },
+    {
+      "inquiryId": "INQ-0485",
       "action": "created",
       "from": null,
       "to": "quotation",
@@ -15399,15 +15434,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:21:39.125Z"
-    },
-    {
-      "inquiryId": "INQ-0243",
-      "action": "status_change",
-      "from": "quotation",
-      "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-16T12:09:54.119Z"
     }
   ]
 }
