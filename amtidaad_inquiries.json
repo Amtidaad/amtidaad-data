@@ -4012,9 +4012,10 @@
       "location": "Jumeirah Village Circle",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-25",
+      "followups": [],
       "followup": "",
       "scope": "REQUEST FOR PROPOSALS_CRYSTAL RESIDENCE_ELECTRIC VERTICAL TURBINE FIRE PUMP - REPAIR WORK",
       "remarks": "Quotation shared to boss",
@@ -4023,7 +4024,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-05T12:00:58.500Z"
+      "lastUpdatedAt": "2026-12-25T12:40:29.589Z"
     },
     {
       "id": "INQ-0313",
@@ -10994,6 +10995,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0314",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:29.589Z"
+    },
+    {
       "inquiryId": "INQ-0327",
       "action": "edited",
       "from": null,
@@ -15483,15 +15493,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:28:42.328Z"
-    },
-    {
-      "inquiryId": "INQ-0246",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:28:06.100Z"
     }
   ]
 }
