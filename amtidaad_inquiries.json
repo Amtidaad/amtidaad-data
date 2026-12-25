@@ -7561,9 +7561,10 @@
       "location": "Al Barsha",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
+      "followups": [],
       "followup": "",
       "scope": "GROSVENOR BUSINESS TOWER - REQUEST FOR PROPOSAL - FIRE FIGHTING AND CENTRAL BATTERY SYSTEM RECTIFICATION",
       "remarks": "Inquiry forwarded by Shamsa /not quoted from our end",
@@ -7572,7 +7573,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-31T06:15:58.916Z"
+      "lastUpdatedAt": "2026-12-25T12:41:35.248Z"
     },
     {
       "id": "INQ-0154",
@@ -11000,6 +11001,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0155",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:41:35.248Z"
+    },
     {
       "inquiryId": "INQ-0169",
       "action": "edited",
@@ -15487,15 +15497,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:40.106Z"
-    },
-    {
-      "inquiryId": "INQ-0199",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:40.106Z"
