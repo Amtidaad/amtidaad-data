@@ -4612,9 +4612,10 @@
       "location": "Dubai South",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-19",
+      "followups": [],
       "followup": "",
       "scope": "RFP_Request for Supplier Proposal – Rectification of Fire System",
       "remarks": "Assigned to Reshmi/Quotation shared with Boss\nContact Person: Mr. Yawar",
@@ -4623,7 +4624,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-05T12:03:01.426Z"
+      "lastUpdatedAt": "2026-12-25T12:40:45.902Z"
     },
     {
       "id": "INQ-0287",
@@ -10996,6 +10997,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0288",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:45.902Z"
+    },
+    {
       "inquiryId": "INQ-0290",
       "action": "edited",
       "from": null,
@@ -15485,15 +15495,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:16.262Z"
-    },
-    {
-      "inquiryId": "INQ-0229",
-      "action": "status_change",
-      "from": "new",
-      "to": "approved",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:28:42.328Z"
     }
   ]
 }
