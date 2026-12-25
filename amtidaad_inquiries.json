@@ -9618,9 +9618,10 @@
       "location": "Nad Al Sheba 1, Sobha Hartland",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-17",
+      "followups": [],
       "followup": "",
       "scope": "RECTIFICATION OF FIRE EQUIPMENTS",
       "remarks": "Assigned to Reshmi/ revised quotation shared by Gary",
@@ -9629,7 +9630,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-17T10:24:25.076Z"
+      "lastUpdatedAt": "2026-12-25T12:43:31.770Z"
     },
     {
       "id": "INQ-0063",
@@ -11010,6 +11011,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0064",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:43:31.770Z"
+    },
     {
       "inquiryId": "INQ-0065",
       "action": "edited",
@@ -15497,15 +15507,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T09:56:54.606Z"
-    },
-    {
-      "inquiryId": "INQ-0282",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T09:56:54.606Z"
