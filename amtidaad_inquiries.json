@@ -9803,9 +9803,10 @@
       "location": "Arjan",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
+      "followups": [],
       "followup": "",
       "scope": "RFQ_BEVERLY BOULEVARD_ Rectification of Fire Suppression system.",
       "remarks": "Assigned to Reshmi | Not quoted from our end",
@@ -9814,7 +9815,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-27T08:16:12.837Z"
+      "lastUpdatedAt": "2026-12-25T12:43:45.206Z"
     },
     {
       "id": "INQ-0055",
@@ -11011,6 +11012,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0056",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:43:45.206Z"
+    },
     {
       "inquiryId": "INQ-0064",
       "action": "edited",
@@ -15501,15 +15511,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T09:57:49.992Z"
-    },
-    {
-      "inquiryId": "INQ-0282",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T09:56:54.606Z"
     }
   ]
 }
