@@ -4565,9 +4565,10 @@
       "location": "Palm Jumeirah",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-21",
+      "followups": [],
       "followup": "",
       "scope": "REQUEST FOR PROPOSALS_PALM COUTURE RESIDENCE_RECTIFICATION OF FIRE FIGHTING SYSTEM",
       "remarks": "Shared to Boss",
@@ -4576,7 +4577,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-05T12:01:53.470Z"
+      "lastUpdatedAt": "2026-12-25T12:40:37.664Z"
     },
     {
       "id": "INQ-0289",
@@ -10995,6 +10996,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0290",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:37.664Z"
+    },
+    {
       "inquiryId": "INQ-0314",
       "action": "edited",
       "from": null,
@@ -15481,15 +15491,6 @@
       "action": "status_change",
       "from": "new",
       "to": "approved",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:28:42.328Z"
-    },
-    {
-      "inquiryId": "INQ-0229",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:28:42.328Z"
