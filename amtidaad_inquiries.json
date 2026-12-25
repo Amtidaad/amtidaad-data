@@ -3712,9 +3712,10 @@
       "location": "International City",
       "service": "Other",
       "source": "",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-28",
+      "followups": [],
       "followup": "",
       "scope": "RFP_Al Marsoumy_Request for Supplier Proposal –   Fire Fighting System",
       "remarks": "Quoted shared to boss",
@@ -3723,7 +3724,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-05T11:59:47.808Z"
+      "lastUpdatedAt": "2026-12-25T12:40:20.626Z"
     },
     {
       "id": "INQ-0326",
@@ -10993,6 +10994,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0327",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:20.626Z"
+    },
+    {
       "inquiryId": "INQ-0408",
       "action": "edited",
       "from": null,
@@ -15479,15 +15489,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:28:06.100Z"
-    },
-    {
-      "inquiryId": "INQ-0246",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:28:06.100Z"
