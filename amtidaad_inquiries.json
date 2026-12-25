@@ -8993,9 +8993,10 @@
       "location": "",
       "service": "AMC - Fire Alarm",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-07-28",
+      "followups": [],
       "followup": "",
       "scope": "AMC",
       "remarks": "Quoted by Angelika",
@@ -9004,7 +9005,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-07-28T12:33:34.609Z"
+      "lastUpdatedAt": "2026-12-25T12:42:53.547Z"
     },
     {
       "id": "INQ-0091",
@@ -11006,6 +11007,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0092",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:42:53.547Z"
+    },
     {
       "inquiryId": "INQ-0113",
       "action": "edited",
@@ -15493,15 +15503,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:31:17.066Z"
-    },
-    {
-      "inquiryId": "INQ-0217",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:31:17.066Z"
