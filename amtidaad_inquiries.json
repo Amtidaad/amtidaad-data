@@ -10126,9 +10126,10 @@
       "location": "Jumeirah Village Circle",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-04",
+      "followups": [],
       "followup": "",
       "scope": "RFQ_UNIESTATE PRIME TOWER_RECTIFICATION OF FIRE FIGHTING",
       "remarks": "Assigned to Reshmi | SO9362 - AED31,725.25 w/ VAT | Revised quote shared by Reshmi",
@@ -10137,7 +10138,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-04T07:46:19.860Z"
+      "lastUpdatedAt": "2026-12-25T12:43:54.079Z"
     },
     {
       "id": "INQ-0040",
@@ -11012,6 +11013,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0041",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:43:54.079Z"
+    },
     {
       "inquiryId": "INQ-0056",
       "action": "edited",
@@ -15502,15 +15512,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T10:24:54.441Z"
-    },
-    {
-      "inquiryId": "INQ-0282",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T09:57:49.992Z"
     }
   ]
 }
