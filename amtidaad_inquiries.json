@@ -1157,9 +1157,10 @@
       "location": "Business Bay",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "awarded",
       "quotDate": "2026-11-05",
+      "followups": [],
       "followup": "",
       "scope": "Rectification",
       "remarks": "Correct SO: S10176",
@@ -1168,7 +1169,7 @@
       "securedValue": 666750,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T09:10:37.732Z"
+      "lastUpdatedAt": "2026-12-25T12:39:48.114Z"
     },
     {
       "id": "INQ-0438",
@@ -10991,6 +10992,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0439",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:39:48.114Z"
+    },
+    {
       "inquiryId": "INQ-0440",
       "action": "edited",
       "from": null,
@@ -15480,15 +15490,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:46:52.497Z"
-    },
-    {
-      "inquiryId": "INQ-0281",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:28:28.011Z"
     }
   ]
 }
