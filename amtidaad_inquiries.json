@@ -1109,9 +1109,10 @@
       "location": "Jumeirah Village Circle",
       "service": "AMC - Fire Alarm",
       "source": "WhatsApp",
-      "assigned": "",
+      "assigned": "BD Executive",
       "status": "awarded",
       "quotDate": "2026-11-06",
+      "followups": [],
       "followup": "",
       "scope": "AMC of Fire Alarm System",
       "remarks": "Correct SO NO. S10179",
@@ -1120,7 +1121,7 @@
       "securedValue": 10500,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T09:10:28.566Z"
+      "lastUpdatedAt": "2026-12-25T12:39:27.208Z"
     },
     {
       "id": "INQ-0440",
@@ -10989,6 +10990,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0441",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:39:27.208Z"
+    },
+    {
       "inquiryId": "INQ-0481",
       "action": "edited",
       "from": null,
@@ -15478,15 +15488,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:27:25.227Z"
-    },
-    {
-      "inquiryId": "INQ-0279",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:26:03.377Z"
     }
   ]
 }
