@@ -7816,9 +7816,10 @@
       "location": "Dubai Hills Estate",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-21",
+      "followups": [],
       "followup": "",
       "scope": "NATIONAL BONDS - 399 HILLS PARK TOWER B - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary | Original price @ 127155, revised on the 31st Augusr",
@@ -7827,7 +7828,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-31T13:29:34.972Z"
+      "lastUpdatedAt": "2026-12-25T12:41:53.170Z"
     },
     {
       "id": "INQ-0143",
@@ -11002,6 +11003,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0144",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:41:53.170Z"
+    },
     {
       "inquiryId": "INQ-0153",
       "action": "edited",
@@ -15489,15 +15499,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:53.578Z"
-    },
-    {
-      "inquiryId": "INQ-0200",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:53.578Z"
