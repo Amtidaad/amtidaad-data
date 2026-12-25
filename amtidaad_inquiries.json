@@ -8346,9 +8346,10 @@
       "location": "Jumeirah Village Circle",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
+      "followups": [],
       "followup": "",
       "scope": "CASA GRANDE - REQUEST FOR PROPOSAL - RECTIFICATION OF FIRE FIGHTING SYSTEM",
       "remarks": "assigned to Gary /  survey done by Gary however proper detail or scope was not provided - quotation was not shared",
@@ -8357,7 +8358,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-26T11:04:04.870Z"
+      "lastUpdatedAt": "2026-12-25T12:42:06.155Z"
     },
     {
       "id": "INQ-0119",
@@ -11003,6 +11004,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0120",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:42:06.155Z"
+    },
     {
       "inquiryId": "INQ-0144",
       "action": "edited",
@@ -15493,15 +15503,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:31:06.113Z"
-    },
-    {
-      "inquiryId": "INQ-0200",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:53.578Z"
     }
   ]
 }
