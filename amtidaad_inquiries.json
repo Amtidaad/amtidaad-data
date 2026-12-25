@@ -140,9 +140,10 @@
       "location": "",
       "service": "Other",
       "source": "WhatsApp",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-01-10",
+      "followups": [],
       "followup": "",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S09978",
@@ -151,7 +152,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T10:09:44.558Z"
+      "lastUpdatedAt": "2026-12-25T12:38:54.741Z"
     },
     {
       "id": "INQ-0482",
@@ -10986,6 +10987,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0483",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:38:54.741Z"
+    },
+    {
       "inquiryId": "INQ-0486",
       "action": "created",
       "from": null,
@@ -15472,15 +15482,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:22:30.287Z"
-    },
-    {
-      "inquiryId": "INQ-0275",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:22:30.287Z"
