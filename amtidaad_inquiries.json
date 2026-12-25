@@ -5510,9 +5510,10 @@
       "location": "Jumeirah Village Circle",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-18",
+      "followups": [],
       "followup": "",
       "scope": "REQUEST FOR PROPOSALS_CHAIMAA AVENUE 2_RECTIFICATION OF FIRE FIGHTING",
       "remarks": "Quoted by Reshmi",
@@ -5521,7 +5522,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-18T06:49:35.153Z"
+      "lastUpdatedAt": "2026-12-25T12:40:56.345Z"
     },
     {
       "id": "INQ-0246",
@@ -10997,6 +10998,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0247",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:56.345Z"
+    },
+    {
       "inquiryId": "INQ-0288",
       "action": "edited",
       "from": null,
@@ -15483,15 +15493,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:16.262Z"
-    },
-    {
-      "inquiryId": "INQ-0163",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:16.262Z"
