@@ -6063,9 +6063,10 @@
       "location": "",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "awarded",
       "quotDate": "2026-09-08",
+      "followups": [],
       "followup": "",
       "scope": "RFP_Request for Supplier Proposal – 1ST PPM FIRE RECTIFICATION WORKS Burj Al Nujoom",
       "remarks": "Quoted by Reshmi/ LPO no. 75 received on 3rd Oct",
@@ -6074,7 +6075,7 @@
       "securedValue": 110250,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-05T06:01:53.960Z"
+      "lastUpdatedAt": "2026-12-25T12:41:05.334Z"
     },
     {
       "id": "INQ-0222",
@@ -10998,6 +10999,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0223",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:41:05.334Z"
+    },
+    {
       "inquiryId": "INQ-0247",
       "action": "edited",
       "from": null,
@@ -15487,15 +15497,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:27.234Z"
-    },
-    {
-      "inquiryId": "INQ-0163",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:16.262Z"
     }
   ]
 }
