@@ -1133,9 +1133,10 @@
       "location": "Jumeirah Village Circle",
       "service": "Other",
       "source": "Email",
-      "assigned": "",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-11-10",
+      "followups": [],
       "followup": "",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S10174",
@@ -1144,7 +1145,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-11-18T07:10:49.415Z"
+      "lastUpdatedAt": "2026-12-25T12:39:39.228Z"
     },
     {
       "id": "INQ-0439",
@@ -10990,6 +10991,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0440",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:39:39.228Z"
+    },
+    {
       "inquiryId": "INQ-0441",
       "action": "edited",
       "from": null,
@@ -15479,15 +15489,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:28:28.011Z"
-    },
-    {
-      "inquiryId": "INQ-0280",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:27:25.227Z"
     }
   ]
 }
