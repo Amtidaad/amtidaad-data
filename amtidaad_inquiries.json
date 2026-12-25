@@ -7261,9 +7261,10 @@
       "location": "Motor City",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-21",
+      "followups": [],
       "followup": "",
       "scope": "BARTON HOUSE 1 - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary",
@@ -7272,7 +7273,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-21T12:02:40.249Z"
+      "lastUpdatedAt": "2026-12-25T12:41:26.006Z"
     },
     {
       "id": "INQ-0168",
@@ -10999,6 +11000,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0169",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:41:26.006Z"
+    },
     {
       "inquiryId": "INQ-0180",
       "action": "edited",
@@ -15489,15 +15499,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:40.106Z"
-    },
-    {
-      "inquiryId": "INQ-0175",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:27.234Z"
     }
   ]
 }
