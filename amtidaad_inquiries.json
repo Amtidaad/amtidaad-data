@@ -9248,9 +9248,10 @@
       "location": "Jebel Ali First, Dubai",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-07-28",
+      "followups": [],
       "followup": "",
       "scope": "SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quoted by Angelika",
@@ -9259,7 +9260,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-07-28T12:30:18.909Z"
+      "lastUpdatedAt": "2026-12-25T12:43:13.133Z"
     },
     {
       "id": "INQ-0080",
@@ -11008,6 +11009,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0081",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:43:13.133Z"
+    },
     {
       "inquiryId": "INQ-0082",
       "action": "edited",
@@ -15495,15 +15505,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:31:31.668Z"
-    },
-    {
-      "inquiryId": "INQ-0225",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:31:31.668Z"
