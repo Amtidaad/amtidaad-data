@@ -9594,9 +9594,10 @@
       "location": "Nad Al Sheba 1",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-04",
+      "followups": [],
       "followup": "",
       "scope": "RECTIFICATION OF FIRE EQUIPMENTS",
       "remarks": "Assigned to Reshmi/ Revised offer shared by Gary",
@@ -9605,7 +9606,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-04T06:08:24.575Z"
+      "lastUpdatedAt": "2026-12-25T12:43:21.296Z"
     },
     {
       "id": "INQ-0064",
@@ -11009,6 +11010,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0065",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:43:21.296Z"
+    },
     {
       "inquiryId": "INQ-0081",
       "action": "edited",
@@ -15499,15 +15509,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T09:56:54.606Z"
-    },
-    {
-      "inquiryId": "INQ-0225",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:31:31.668Z"
     }
   ]
 }
