@@ -164,9 +164,10 @@
       "location": "International City 2",
       "service": "Other",
       "source": "WhatsApp",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-11-12",
+      "followups": [],
       "followup": "",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S0",
@@ -175,7 +176,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-07T10:04:43.741Z"
+      "lastUpdatedAt": "2026-12-25T12:39:04.727Z"
     },
     {
       "id": "INQ-0481",
@@ -10987,6 +10988,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0482",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:39:04.727Z"
+    },
+    {
       "inquiryId": "INQ-0483",
       "action": "edited",
       "from": null,
@@ -15476,15 +15486,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:24:41.024Z"
-    },
-    {
-      "inquiryId": "INQ-0275",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:22:30.287Z"
     }
   ]
 }
