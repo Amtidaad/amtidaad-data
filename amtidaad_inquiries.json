@@ -1848,9 +1848,10 @@
       "location": "Dubai",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-10-22",
+      "followups": [],
       "followup": "",
       "scope": "Rectification- S10098",
       "remarks": "",
@@ -1858,8 +1859,8 @@
       "quotValue": 105000,
       "securedValue": null,
       "createdBy": "Estimation Team",
-      "lastUpdatedBy": "Estimation Team",
-      "lastUpdatedAt": "2026-10-23T09:58:07.307Z"
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-25T12:40:09.950Z"
     },
     {
       "id": "INQ-0407",
@@ -10992,6 +10993,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0408",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:40:09.950Z"
+    },
+    {
       "inquiryId": "INQ-0439",
       "action": "edited",
       "from": null,
@@ -15481,15 +15491,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:28:06.100Z"
-    },
-    {
-      "inquiryId": "INQ-0282",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:46:52.497Z"
     }
   ]
 }
