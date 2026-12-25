@@ -8509,9 +8509,10 @@
       "location": "Arjan",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-10-01",
+      "followups": [],
       "followup": "",
       "scope": "REQUEST FOR PROPOSALS_EVERSHINE GARDEN_RECTIFICATION OF FIRE FIGHTING",
       "remarks": "Rev 1 quotation shared by Reshmi",
@@ -8520,7 +8521,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-01T06:24:49.135Z"
+      "lastUpdatedAt": "2026-12-25T12:42:45.413Z"
     },
     {
       "id": "INQ-0112",
@@ -11005,6 +11006,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0113",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:42:45.413Z"
+    },
     {
       "inquiryId": "INQ-0119",
       "action": "edited",
@@ -15495,15 +15505,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:31:17.066Z"
-    },
-    {
-      "inquiryId": "INQ-0210",
-      "action": "status_change",
-      "from": "new",
-      "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:31:06.113Z"
     }
   ]
 }
