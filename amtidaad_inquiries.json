@@ -7007,9 +7007,10 @@
       "location": "Business Bay",
       "service": "Other",
       "source": "Email",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
+      "followups": [],
       "followup": "",
       "scope": "RFP_Request for Supplier Proposal –  Rectification of Fire Alarm System",
       "remarks": "Not quoted from our end",
@@ -7018,7 +7019,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-08-31T06:32:11.394Z"
+      "lastUpdatedAt": "2026-12-25T12:41:14.795Z"
     },
     {
       "id": "INQ-0179",
@@ -10998,6 +10999,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0180",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:41:14.795Z"
+    },
     {
       "inquiryId": "INQ-0223",
       "action": "edited",
@@ -15485,15 +15495,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T08:30:27.234Z"
-    },
-    {
-      "inquiryId": "INQ-0175",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T08:30:27.234Z"
