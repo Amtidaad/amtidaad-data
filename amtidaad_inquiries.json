@@ -1,6 +1,56 @@
 {
   "inquiries": [
     {
+      "id": "INQ-0486",
+      "client": "Dubai Electricity & Water Authority (PJSC)",
+      "project": "DEWA",
+      "phone": "045151443",
+      "email": "contracts@dewa.gov.ae",
+      "date": "2026-12-25",
+      "location": "Dubai",
+      "service": "Other",
+      "source": "Email",
+      "assigned": "Estimation Team",
+      "status": "quotation",
+      "quotDate": "2026-12-25",
+      "followups": [
+        {
+          "date": "2026-12-30",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-03",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-07",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-11",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-15",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-30",
+      "scope": "1000 Ltr Foam Can",
+      "remarks": "Correct SO No. S10379",
+      "quotNo": "0379",
+      "quotValue": 126000,
+      "securedValue": null,
+      "createdBy": "Admin",
+      "lastUpdatedBy": "Admin",
+      "lastUpdatedAt": "2026-12-25T12:32:50.156Z"
+    },
+    {
       "id": "INQ-0485",
       "client": "VITA VELAZZO COMPANY FZE LLC",
       "project": "RAK",
@@ -10936,6 +10986,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0486",
+      "action": "created",
+      "from": null,
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-25T12:32:50.156Z"
+    },
+    {
       "inquiryId": "INQ-0485",
       "action": "followups",
       "from": null,
@@ -15425,15 +15484,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T04:22:30.287Z"
-    },
-    {
-      "inquiryId": "INQ-0277",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T04:21:39.125Z"
     }
   ]
 }
