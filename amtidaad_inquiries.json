@@ -11109,8 +11109,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:05:49.516Z"
         },
         {
           "date": "2027-01-01",
@@ -11133,7 +11135,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "Rectification",
       "remarks": "Assigned to Reshmi | Quote sent to client",
       "quotNo": "9268",
@@ -11141,7 +11143,7 @@
       "securedValue": null,
       "createdBy": "BD Executive",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:22:18.773Z"
+      "lastUpdatedAt": "2026-12-28T11:05:49.516Z"
     },
     {
       "id": "INQ-0021",
@@ -11579,6 +11581,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0022",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:05:49.516Z"
+    },
     {
       "inquiryId": "INQ-0090",
       "action": "edited",
@@ -16069,15 +16080,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T08:52:24.851Z"
-    },
-    {
-      "inquiryId": "INQ-0297",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T08:04:47.060Z"
     }
   ]
 }
