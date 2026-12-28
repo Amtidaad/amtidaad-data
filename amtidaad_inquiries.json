@@ -9715,8 +9715,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:06:40.562Z"
         },
         {
           "date": "2027-01-01",
@@ -9739,7 +9741,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quoted by Angelika",
       "quotNo": "9465",
@@ -9747,7 +9749,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:23:53.303Z"
+      "lastUpdatedAt": "2026-12-28T11:06:40.562Z"
     },
     {
       "id": "INQ-0080",
@@ -11585,6 +11587,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0081",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:06:40.562Z"
+    },
     {
       "inquiryId": "INQ-0065",
       "action": "edited",
@@ -16075,15 +16086,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T09:57:34.025Z"
-    },
-    {
-      "inquiryId": "INQ-0315",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T08:54:24.705Z"
     }
   ]
 }
