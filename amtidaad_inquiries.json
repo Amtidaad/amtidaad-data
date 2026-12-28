@@ -10137,8 +10137,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:06:07.470Z"
         },
         {
           "date": "2027-01-01",
@@ -10161,7 +10163,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "RECTIFICATION OF FIRE EQUIPMENTS",
       "remarks": "Assigned to Reshmi/ revised quotation shared by Gary",
       "quotNo": "9409",
@@ -10169,7 +10171,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:23:10.025Z"
+      "lastUpdatedAt": "2026-12-28T11:06:07.470Z"
     },
     {
       "id": "INQ-0063",
@@ -11581,6 +11583,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0064",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:06:07.471Z"
+    },
     {
       "inquiryId": "INQ-0022",
       "action": "edited",
@@ -16068,15 +16079,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T08:52:24.851Z"
-    },
-    {
-      "inquiryId": "INQ-0300",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T08:52:24.851Z"
