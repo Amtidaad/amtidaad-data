@@ -1910,9 +1910,10 @@
       "location": "",
       "service": "Other",
       "source": "WhatsApp",
-      "assigned": "Estimation Team",
+      "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-10-28",
+      "followups": [],
       "followup": "",
       "scope": "Quotation for CBS Rectification",
       "remarks": "Correct SO No. 10124/ Quoted by Reshmi",
@@ -1921,7 +1922,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-28T10:28:39.131Z"
+      "lastUpdatedAt": "2026-12-28T10:49:23.682Z"
     },
     {
       "id": "INQ-0410",
@@ -11540,6 +11541,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0411",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:49:23.682Z"
+    },
+    {
       "inquiryId": "INQ-0427",
       "action": "edited",
       "from": null,
@@ -16029,15 +16039,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T04:06:38.855Z"
-    },
-    {
-      "inquiryId": "INQ-0294",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T13:07:33.188Z"
     }
   ]
 }
