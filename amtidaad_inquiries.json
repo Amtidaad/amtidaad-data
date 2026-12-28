@@ -1996,8 +1996,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:00:52.901Z"
         },
         {
           "date": "2027-01-01",
@@ -2020,7 +2022,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "Rectification- S10098",
       "remarks": "",
       "quotNo": "0098",
@@ -2028,7 +2030,7 @@
       "securedValue": null,
       "createdBy": "Estimation Team",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:18:54.233Z"
+      "lastUpdatedAt": "2026-12-28T11:00:52.902Z"
     },
     {
       "id": "INQ-0407",
@@ -11553,6 +11555,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0408",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:00:52.902Z"
+    },
+    {
       "inquiryId": "INQ-0440",
       "action": "edited",
       "from": null,
@@ -16042,15 +16053,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T11:25:13.572Z"
-    },
-    {
-      "inquiryId": "INQ-0305",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T11:22:42.666Z"
     }
   ]
 }
