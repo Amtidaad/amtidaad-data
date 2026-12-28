@@ -5917,7 +5917,34 @@
       "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-09-11",
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-29",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-02",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-06",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-10",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-14",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-29",
       "scope": "Tender for Elegance Tower – NOV 2026 - DEC 2029  - B6.08-Emergency Central Battery System",
       "remarks": "Quoted by Reshmi",
       "quotNo": "9816",
@@ -5925,7 +5952,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-11T10:18:11.813Z"
+      "lastUpdatedAt": "2026-12-28T11:39:24.170Z"
     },
     {
       "id": "INQ-0241",
@@ -11618,6 +11645,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0242",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:39:24.170Z"
+    },
+    {
       "inquiryId": "INQ-0276",
       "action": "edited",
       "from": null,
@@ -16107,15 +16143,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T12:57:37.702Z"
-    },
-    {
-      "inquiryId": "INQ-0317",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T12:03:32.565Z"
     }
   ]
 }
