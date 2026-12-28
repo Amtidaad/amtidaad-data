@@ -4727,7 +4727,34 @@
       "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-11-16",
-      "followup": "",
+      "followups": [
+        {
+          "date": "2027-01-11",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-15",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-19",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-23",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-27",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2027-01-11",
       "scope": "FM200 SOLUTION REQ.",
       "remarks": "Quoted by Faizan\nCorrect SO. - S10227",
       "quotNo": "0227",
@@ -4735,7 +4762,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-11-18T12:30:36.464Z"
+      "lastUpdatedAt": "2026-12-28T11:23:31.907Z"
     },
     {
       "id": "INQ-0292",
@@ -11590,6 +11617,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0293",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:23:31.907Z"
+    },
+    {
       "inquiryId": "INQ-0082",
       "action": "edited",
       "from": null,
@@ -16079,15 +16115,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T10:29:35.200Z"
-    },
-    {
-      "inquiryId": "INQ-0278",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T09:57:34.025Z"
     }
   ]
 }
