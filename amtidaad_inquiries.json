@@ -5735,30 +5735,6 @@
       "lastUpdatedAt": "2026-10-06T06:26:28.414Z"
     },
     {
-      "id": "INQ-0247",
-      "client": "Stratum",
-      "project": "CHAIMAA AVENUE 2",
-      "phone": "97142826460",
-      "email": "Contracts1@stratum.ae",
-      "date": "2026-09-11",
-      "location": "Jumeirah Village Circle",
-      "service": "Other",
-      "source": "Email",
-      "assigned": "BD Executive",
-      "status": "quotation",
-      "quotDate": "2026-09-18",
-      "followups": [],
-      "followup": "",
-      "scope": "REQUEST FOR PROPOSALS_CHAIMAA AVENUE 2_RECTIFICATION OF FIRE FIGHTING",
-      "remarks": "Quoted by Reshmi",
-      "quotNo": "9833",
-      "quotValue": 22050,
-      "securedValue": null,
-      "createdBy": "Admin",
-      "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:40:56.345Z"
-    },
-    {
       "id": "INQ-0246",
       "client": "Trojan Holding",
       "project": "•RA4119 - Office Building Complex, Shahkbout, Abu Dhabi, UAE",
@@ -11499,15 +11475,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-12-25T12:41:05.334Z"
-    },
-    {
-      "inquiryId": "INQ-0247",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-12-25T12:40:56.345Z"
     },
     {
       "inquiryId": "INQ-0288",
