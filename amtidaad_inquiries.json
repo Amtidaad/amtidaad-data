@@ -8535,8 +8535,34 @@
       "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "CASA GRANDE - REQUEST FOR PROPOSAL - RECTIFICATION OF FIRE FIGHTING SYSTEM",
       "remarks": "assigned to Gary /  survey done by Gary however proper detail or scope was not provided - quotation was not shared",
       "quotNo": null,
@@ -8544,7 +8570,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:42:06.155Z"
+      "lastUpdatedAt": "2026-12-28T10:25:43.449Z"
     },
     {
       "id": "INQ-0119",
@@ -11408,6 +11434,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0120",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:25:43.449Z"
+    },
     {
       "inquiryId": "INQ-0119",
       "action": "edited",
@@ -15898,15 +15933,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-21T12:05:10.409Z"
-    },
-    {
-      "inquiryId": "INQ-0024",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-21T12:04:19.146Z"
     }
   ]
 }
