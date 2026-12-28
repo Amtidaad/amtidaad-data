@@ -4750,8 +4750,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-21",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "REQUEST FOR PROPOSALS_PALM COUTURE RESIDENCE_RECTIFICATION OF FIRE FIGHTING SYSTEM",
       "remarks": "Shared to Boss",
       "quotNo": "9905",
@@ -4759,7 +4785,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:40:37.664Z"
+      "lastUpdatedAt": "2026-12-28T10:19:32.992Z"
     },
     {
       "id": "INQ-0289",
@@ -11197,6 +11223,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0290",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:19:32.992Z"
+    },
+    {
       "inquiryId": "INQ-0314",
       "action": "edited",
       "from": null,
@@ -15686,15 +15721,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-18T09:56:20.928Z"
-    },
-    {
-      "inquiryId": "INQ-0229",
-      "action": "status_change",
-      "from": "approved",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-18T09:52:24.606Z"
     }
   ]
 }
