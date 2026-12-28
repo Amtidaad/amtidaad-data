@@ -8005,8 +8005,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-21",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "NATIONAL BONDS - 399 HILLS PARK TOWER B - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary | Original price @ 127155, revised on the 31st Augusr",
       "quotNo": "9637",
@@ -8014,7 +8040,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:41:53.170Z"
+      "lastUpdatedAt": "2026-12-28T10:26:05.126Z"
     },
     {
       "id": "INQ-0143",
@@ -11434,6 +11460,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0144",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:26:05.126Z"
+    },
     {
       "inquiryId": "INQ-0120",
       "action": "edited",
@@ -15924,15 +15959,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-21T13:21:04.102Z"
-    },
-    {
-      "inquiryId": "INQ-0024",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-21T12:05:10.409Z"
     }
   ]
 }
