@@ -4874,8 +4874,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:01:37.948Z"
         },
         {
           "date": "2027-01-01",
@@ -4898,7 +4900,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "RFP_Request for Supplier Proposal – Rectification of Fire System",
       "remarks": "Assigned to Reshmi/Quotation shared with Boss\nContact Person: Mr. Yawar",
       "quotNo": "9895",
@@ -4906,7 +4908,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:19:45.868Z"
+      "lastUpdatedAt": "2026-12-28T11:01:37.948Z"
     },
     {
       "id": "INQ-0287",
@@ -11561,6 +11563,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0288",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:01:37.948Z"
+    },
+    {
       "inquiryId": "INQ-0290",
       "action": "edited",
       "from": null,
@@ -16050,15 +16061,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T04:40:57.087Z"
-    },
-    {
-      "inquiryId": "INQ-0309",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T12:13:52.176Z"
     }
   ]
 }
