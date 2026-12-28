@@ -7832,8 +7832,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:03:40.588Z"
         },
         {
           "date": "2027-01-01",
@@ -7856,7 +7858,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "GROSVENOR BUSINESS TOWER - REQUEST FOR PROPOSAL - FIRE FIGHTING AND CENTRAL BATTERY SYSTEM RECTIFICATION",
       "remarks": "Correct SO No. S09265\nInquiry forwarded by Shamsa /not quoted from our end",
       "quotNo": "9265",
@@ -7864,7 +7866,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:32:11.289Z"
+      "lastUpdatedAt": "2026-12-28T11:03:40.588Z"
     },
     {
       "id": "INQ-0154",
@@ -11565,6 +11567,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0155",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:03:40.588Z"
+    },
     {
       "inquiryId": "INQ-0169",
       "action": "edited",
@@ -16055,15 +16066,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T06:25:19.544Z"
-    },
-    {
-      "inquiryId": "INQ-0312",
-      "action": "created",
-      "from": null,
-      "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T04:51:00.169Z"
     }
   ]
 }
