@@ -8673,8 +8673,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:04:35.499Z"
         },
         {
           "date": "2027-01-01",
@@ -8697,7 +8699,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "CASA GRANDE - REQUEST FOR PROPOSAL - RECTIFICATION OF FIRE FIGHTING SYSTEM",
       "remarks": "assigned to Gary /  survey done by Gary however proper detail or scope was not provided - quotation was not shared",
       "quotNo": null,
@@ -8705,7 +8707,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:25:43.449Z"
+      "lastUpdatedAt": "2026-12-28T11:04:35.499Z"
     },
     {
       "id": "INQ-0119",
@@ -11569,6 +11571,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0120",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:04:35.499Z"
+    },
     {
       "inquiryId": "INQ-0144",
       "action": "edited",
@@ -16059,15 +16070,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T06:27:06.624Z"
-    },
-    {
-      "inquiryId": "INQ-0277",
-      "action": "status_change",
-      "from": "quotation",
-      "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T06:25:19.544Z"
     }
   ]
 }
