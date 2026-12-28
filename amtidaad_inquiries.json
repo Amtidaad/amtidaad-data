@@ -3845,8 +3845,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-28",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "RFP_Al Marsoumy_Request for Supplier Proposal –   Fire Fighting System",
       "remarks": "Quoted shared to boss",
       "quotNo": "9958",
@@ -3854,7 +3880,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:40:20.626Z"
+      "lastUpdatedAt": "2026-12-28T10:19:10.399Z"
     },
     {
       "id": "INQ-0326",
@@ -11145,6 +11171,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0327",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:19:10.399Z"
+    },
+    {
       "inquiryId": "INQ-0408",
       "action": "edited",
       "from": null,
@@ -15634,15 +15669,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-18T09:52:24.605Z"
-    },
-    {
-      "inquiryId": "INQ-0247",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-18T06:49:35.153Z"
     }
   ]
 }
