@@ -4487,7 +4487,7 @@
     {
       "id": "INQ-0303",
       "client": "Grand Tulip Media Hotel",
-      "project": "Grand Tulip Media Hotel",
+      "project": "Golden Tulip Media Hotel",
       "phone": "97144489888",
       "email": "engineering@goldentulipmediahotel.com",
       "date": "2026-09-23",
@@ -4497,6 +4497,7 @@
       "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-09-23",
+      "followups": [],
       "followup": "",
       "scope": "Re: Service Report_September 18, 2026 (Generator Quotation)",
       "remarks": "Quoted by Gary",
@@ -4505,7 +4506,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-23T11:19:33.206Z"
+      "lastUpdatedAt": "2026-12-28T11:40:11.342Z"
     },
     {
       "id": "INQ-0302",
@@ -11645,6 +11646,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0303",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:40:11.342Z"
+    },
+    {
       "inquiryId": "INQ-0242",
       "action": "edited",
       "from": null,
@@ -16134,15 +16144,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-25T09:39:14.031Z"
-    },
-    {
-      "inquiryId": "INQ-0318",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T12:57:37.702Z"
     }
   ]
 }
