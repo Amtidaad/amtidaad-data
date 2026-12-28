@@ -7450,8 +7450,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-21",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "BARTON HOUSE 1 - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary",
       "quotNo": "9638",
@@ -7459,7 +7485,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:41:26.006Z"
+      "lastUpdatedAt": "2026-12-28T10:32:44.588Z"
     },
     {
       "id": "INQ-0168",
@@ -11486,6 +11512,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0169",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:32:44.588Z"
+    },
     {
       "inquiryId": "INQ-0155",
       "action": "status_change",
@@ -15976,15 +16011,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-22T10:09:48.468Z"
-    },
-    {
-      "inquiryId": "INQ-0292",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T10:08:07.258Z"
     }
   ]
 }
