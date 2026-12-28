@@ -7795,7 +7795,7 @@
       "service": "Other",
       "source": "Email",
       "assigned": "BD Executive",
-      "status": "quotation",
+      "status": "lost",
       "quotDate": "2026-08-17",
       "followups": [],
       "followup": "",
@@ -7806,7 +7806,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:41:44.460Z"
+      "lastUpdatedAt": "2026-12-28T10:26:21.582Z"
     },
     {
       "id": "INQ-0152",
@@ -11460,6 +11460,24 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0153",
+      "action": "status_change",
+      "from": "quotation",
+      "to": "lost",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:26:21.582Z"
+    },
+    {
+      "inquiryId": "INQ-0153",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:26:21.582Z"
+    },
     {
       "inquiryId": "INQ-0144",
       "action": "edited",
@@ -15941,24 +15959,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-22T07:54:59.556Z"
-    },
-    {
-      "inquiryId": "INQ-0290",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T05:14:22.167Z"
-    },
-    {
-      "inquiryId": "INQ-0289",
-      "action": "created",
-      "from": null,
-      "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-21T13:21:04.102Z"
     }
   ]
 }
