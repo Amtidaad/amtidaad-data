@@ -10753,8 +10753,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-10-06",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "Rectification",
       "remarks": "Assigned to Reshmi | Quote sent to client",
       "quotNo": "9268",
@@ -10762,7 +10788,7 @@
       "securedValue": null,
       "createdBy": "BD Executive",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:44:06.563Z"
+      "lastUpdatedAt": "2026-12-28T10:22:18.773Z"
     },
     {
       "id": "INQ-0021",
@@ -11200,6 +11226,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0022",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:22:18.773Z"
+    },
     {
       "inquiryId": "INQ-0288",
       "action": "edited",
