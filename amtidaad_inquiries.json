@@ -7748,10 +7748,36 @@
       "service": "Other",
       "source": "Email",
       "assigned": "BD Executive",
-      "status": "lost",
+      "status": "quotation",
       "quotDate": "",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "GROSVENOR BUSINESS TOWER - REQUEST FOR PROPOSAL - FIRE FIGHTING AND CENTRAL BATTERY SYSTEM RECTIFICATION",
       "remarks": "Correct SO No. S09265\nInquiry forwarded by Shamsa /not quoted from our end",
       "quotNo": "9265",
@@ -7759,7 +7785,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:31:09.897Z"
+      "lastUpdatedAt": "2026-12-28T10:32:11.289Z"
     },
     {
       "id": "INQ-0154",
@@ -11460,6 +11486,24 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0155",
+      "action": "status_change",
+      "from": "lost",
+      "to": "quotation",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:32:11.289Z"
+    },
+    {
+      "inquiryId": "INQ-0155",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:32:11.289Z"
+    },
     {
       "inquiryId": "INQ-0155",
       "action": "edited",
@@ -15941,24 +15985,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-22T10:08:07.258Z"
-    },
-    {
-      "inquiryId": "INQ-0291",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T08:01:56.062Z"
-    },
-    {
-      "inquiryId": "INQ-0244",
-      "action": "status_change",
-      "from": "lost",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T07:54:59.556Z"
     }
   ]
 }
