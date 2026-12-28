@@ -8892,8 +8892,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:04:55.202Z"
         },
         {
           "date": "2027-01-01",
@@ -8916,7 +8918,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "REQUEST FOR PROPOSALS_EVERSHINE GARDEN_RECTIFICATION OF FIRE FIGHTING",
       "remarks": "Rev 1 quotation shared by Reshmi",
       "quotNo": "9968",
@@ -8924,7 +8926,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:24:53.347Z"
+      "lastUpdatedAt": "2026-12-28T11:04:55.202Z"
     },
     {
       "id": "INQ-0112",
@@ -11573,6 +11575,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0113",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:04:55.202Z"
+    },
     {
       "inquiryId": "INQ-0119",
       "action": "edited",
@@ -16063,15 +16074,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T07:05:57.796Z"
-    },
-    {
-      "inquiryId": "INQ-0314",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T06:45:37.696Z"
     }
   ]
 }
