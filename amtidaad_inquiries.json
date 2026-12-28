@@ -9807,8 +9807,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-08-17",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "RECTIFICATION OF FIRE EQUIPMENTS",
       "remarks": "Assigned to Reshmi/ revised quotation shared by Gary",
       "quotNo": "9409",
@@ -9816,7 +9842,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:43:31.770Z"
+      "lastUpdatedAt": "2026-12-28T10:23:10.025Z"
     },
     {
       "id": "INQ-0063",
@@ -11226,6 +11252,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0064",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:23:10.025Z"
+    },
     {
       "inquiryId": "INQ-0041",
       "action": "status_change",
@@ -15716,15 +15751,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-18T13:28:59.636Z"
-    },
-    {
-      "inquiryId": "INQ-0273",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-18T10:19:06.820Z"
     }
   ]
 }
