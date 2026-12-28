@@ -9413,8 +9413,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-07-28",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "NVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quoted by Angelika",
       "quotNo": "9463",
@@ -9422,7 +9448,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:43:03.512Z"
+      "lastUpdatedAt": "2026-12-28T10:24:08.853Z"
     },
     {
       "id": "INQ-0081",
@@ -11304,6 +11330,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0082",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:24:08.853Z"
+    },
     {
       "inquiryId": "INQ-0081",
       "action": "edited",
@@ -15791,15 +15826,6 @@
       "action": "status_change",
       "from": "new",
       "to": "lost",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-19T07:46:55.800Z"
-    },
-    {
-      "inquiryId": "INQ-0239",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-19T07:46:55.800Z"
