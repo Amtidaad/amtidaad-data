@@ -1887,7 +1887,7 @@
       "location": "",
       "service": "Fire Extinguisher Refilling",
       "source": "WhatsApp",
-      "assigned": "BD Executive",
+      "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-10-29",
       "followups": [],
@@ -1899,7 +1899,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:49:33.654Z"
+      "lastUpdatedAt": "2026-12-28T10:49:50.066Z"
     },
     {
       "id": "INQ-0411",
@@ -11548,6 +11548,15 @@
       "to": null,
       "remarks": "",
       "user": "Admin",
+      "timestamp": "2026-12-28T10:49:50.066Z"
+    },
+    {
+      "inquiryId": "INQ-0412",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
       "timestamp": "2026-12-28T10:49:33.654Z"
     },
     {
@@ -16031,15 +16040,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T07:36:24.457Z"
-    },
-    {
-      "inquiryId": "INQ-0296",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T07:17:43.958Z"
     }
   ]
 }
