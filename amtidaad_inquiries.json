@@ -4218,8 +4218,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:01:17.402Z"
         },
         {
           "date": "2027-01-01",
@@ -4242,7 +4244,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "REQUEST FOR PROPOSALS_CRYSTAL RESIDENCE_ELECTRIC VERTICAL TURBINE FIRE PUMP - REPAIR WORK",
       "remarks": "Quotation shared to boss",
       "quotNo": "9951",
@@ -4250,7 +4252,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:19:22.889Z"
+      "lastUpdatedAt": "2026-12-28T11:01:17.402Z"
     },
     {
       "id": "INQ-0313",
@@ -11557,6 +11559,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0314",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:01:17.402Z"
+    },
+    {
       "inquiryId": "INQ-0327",
       "action": "edited",
       "from": null,
@@ -16046,15 +16057,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T11:46:27.720Z"
-    },
-    {
-      "inquiryId": "INQ-0307",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T11:33:50.077Z"
     }
   ]
 }
