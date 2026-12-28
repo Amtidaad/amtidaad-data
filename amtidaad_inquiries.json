@@ -8698,8 +8698,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-10-01",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "REQUEST FOR PROPOSALS_EVERSHINE GARDEN_RECTIFICATION OF FIRE FIGHTING",
       "remarks": "Rev 1 quotation shared by Reshmi",
       "quotNo": "9968",
@@ -8707,7 +8733,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:42:45.413Z"
+      "lastUpdatedAt": "2026-12-28T10:24:53.347Z"
     },
     {
       "id": "INQ-0112",
@@ -11356,6 +11382,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0113",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:24:53.347Z"
+    },
     {
       "inquiryId": "INQ-0092",
       "action": "edited",
@@ -15843,15 +15878,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-21T04:52:17.241Z"
-    },
-    {
-      "inquiryId": "INQ-0283",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-21T04:52:17.241Z"
