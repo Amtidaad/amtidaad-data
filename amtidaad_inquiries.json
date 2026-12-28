@@ -10313,7 +10313,7 @@
       "service": "Other",
       "source": "Email",
       "assigned": "BD Executive",
-      "status": "quotation",
+      "status": "lost",
       "quotDate": "2026-09-04",
       "followups": [],
       "followup": "",
@@ -10324,7 +10324,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:43:54.079Z"
+      "lastUpdatedAt": "2026-12-28T10:22:47.229Z"
     },
     {
       "id": "INQ-0040",
@@ -11226,6 +11226,24 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0041",
+      "action": "status_change",
+      "from": "quotation",
+      "to": "lost",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:22:47.229Z"
+    },
+    {
+      "inquiryId": "INQ-0041",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:22:47.229Z"
+    },
     {
       "inquiryId": "INQ-0022",
       "action": "edited",
@@ -15704,15 +15722,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-18T10:19:06.820Z"
-    },
-    {
-      "inquiryId": "INQ-0273",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-18T10:19:06.820Z"
