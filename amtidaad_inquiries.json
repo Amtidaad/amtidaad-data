@@ -8115,8 +8115,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:04:02.798Z"
         },
         {
           "date": "2027-01-01",
@@ -8139,7 +8141,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "NATIONAL BONDS - 399 HILLS PARK TOWER B - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary | Original price @ 127155, revised on the 31st Augusr",
       "quotNo": "9637",
@@ -8147,7 +8149,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:26:05.126Z"
+      "lastUpdatedAt": "2026-12-28T11:04:02.798Z"
     },
     {
       "id": "INQ-0143",
@@ -11567,6 +11569,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0144",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:04:02.798Z"
+    },
     {
       "inquiryId": "INQ-0155",
       "action": "edited",
@@ -16054,15 +16065,6 @@
       "action": "status_change",
       "from": "quotation",
       "to": "awarded",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T06:25:19.544Z"
-    },
-    {
-      "inquiryId": "INQ-0277",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T06:25:19.544Z"
