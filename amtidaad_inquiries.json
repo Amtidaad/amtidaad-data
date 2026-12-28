@@ -9474,9 +9474,10 @@
       "location": "",
       "service": "Other",
       "source": "Email",
-      "assigned": "BD Executive",
+      "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-07-28",
+      "followups": [],
       "followup": "",
       "scope": "Fire Blanket 1.2 x 1.2M",
       "remarks": "Quoted by Faizan",
@@ -9485,7 +9486,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-07-28T10:21:31.514Z"
+      "lastUpdatedAt": "2026-12-28T11:05:32.841Z"
     },
     {
       "id": "INQ-0089",
@@ -11578,6 +11579,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0090",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:05:32.841Z"
+    },
     {
       "inquiryId": "INQ-0091",
       "action": "edited",
@@ -16065,15 +16075,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T08:04:47.060Z"
-    },
-    {
-      "inquiryId": "INQ-0297",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T08:04:47.060Z"
