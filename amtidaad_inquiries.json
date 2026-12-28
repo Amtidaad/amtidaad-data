@@ -198,8 +198,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:00:01.227Z"
         },
         {
           "date": "2027-01-01",
@@ -222,7 +224,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S0",
       "quotNo": "9958",
@@ -230,7 +232,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:14:33.642Z"
+      "lastUpdatedAt": "2026-12-28T11:00:01.227Z"
     },
     {
       "id": "INQ-0481",
@@ -248,8 +250,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:00:09.902Z"
         },
         {
           "date": "2027-01-01",
@@ -272,7 +276,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S09895",
       "quotNo": "9895",
@@ -280,7 +284,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:18:29.410Z"
+      "lastUpdatedAt": "2026-12-28T11:00:09.902Z"
     },
     {
       "id": "INQ-0480",
@@ -1219,8 +1223,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:00:21.078Z"
         },
         {
           "date": "2027-01-01",
@@ -1243,7 +1249,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S10174",
       "quotNo": "0174",
@@ -1251,7 +1257,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:17:31.692Z"
+      "lastUpdatedAt": "2026-12-28T11:00:21.078Z"
     },
     {
       "id": "INQ-0439",
@@ -11547,6 +11553,33 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0440",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:00:21.078Z"
+    },
+    {
+      "inquiryId": "INQ-0481",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:00:09.902Z"
+    },
+    {
+      "inquiryId": "INQ-0482",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:00:01.227Z"
+    },
+    {
       "inquiryId": "INQ-0483",
       "action": "followups",
       "from": null,
@@ -16018,33 +16051,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T11:22:42.666Z"
-    },
-    {
-      "inquiryId": "INQ-0304",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T11:21:20.541Z"
-    },
-    {
-      "inquiryId": "INQ-0303",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T11:19:33.206Z"
-    },
-    {
-      "inquiryId": "INQ-0302",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T10:38:46.273Z"
     }
   ]
 }
