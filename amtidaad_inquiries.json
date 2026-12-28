@@ -9437,8 +9437,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-07-28",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quoted by Angelika",
       "quotNo": "9465",
@@ -9446,7 +9472,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:43:13.133Z"
+      "lastUpdatedAt": "2026-12-28T10:23:53.303Z"
     },
     {
       "id": "INQ-0080",
@@ -11278,6 +11304,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0081",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:23:53.303Z"
+    },
     {
       "inquiryId": "INQ-0065",
       "action": "edited",
@@ -15768,15 +15803,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-19T07:46:55.800Z"
-    },
-    {
-      "inquiryId": "INQ-0288",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-19T06:48:59.476Z"
     }
   ]
 }
