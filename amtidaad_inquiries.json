@@ -243,8 +243,34 @@
       "assigned": "BD Executive",
       "status": "quotation",
       "quotDate": "2026-09-19",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "RECTIFICATION",
       "remarks": "Correct SO No. S09895",
       "quotNo": "9895",
@@ -252,7 +278,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:39:16.388Z"
+      "lastUpdatedAt": "2026-12-28T10:18:29.410Z"
     },
     {
       "id": "INQ-0480",
@@ -11093,6 +11119,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0481",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:18:29.410Z"
+    },
+    {
       "inquiryId": "INQ-0483",
       "action": "edited",
       "from": null,
@@ -15582,15 +15617,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-18T06:49:35.153Z"
-    },
-    {
-      "inquiryId": "INQ-0286",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-18T06:09:00.493Z"
     }
   ]
 }
