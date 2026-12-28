@@ -2310,8 +2310,9 @@
       "service": "Other",
       "source": "Email",
       "assigned": "Estimation Team",
-      "status": "new",
+      "status": "lost",
       "quotDate": "",
+      "followups": [],
       "followup": "",
       "scope": "FIRE EXTINGUISHER - REQUEST FOR QUOTE",
       "remarks": "Assigned to Reshmi",
@@ -2320,7 +2321,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-10-16T05:29:48.304Z"
+      "lastUpdatedAt": "2026-12-28T10:52:08.819Z"
     },
     {
       "id": "INQ-0394",
@@ -11544,6 +11545,24 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0395",
+      "action": "status_change",
+      "from": "new",
+      "to": "lost",
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:52:08.819Z"
+    },
+    {
+      "inquiryId": "INQ-0395",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:52:08.819Z"
+    },
+    {
       "inquiryId": "INQ-0396",
       "action": "status_change",
       "from": "new",
@@ -16024,24 +16043,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-23T07:59:04.316Z"
-    },
-    {
-      "inquiryId": "INQ-0300",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T07:44:09.874Z"
-    },
-    {
-      "inquiryId": "INQ-0298",
-      "action": "edited",
-      "from": null,
-      "to": null,
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-23T07:42:40.994Z"
     }
   ]
 }
