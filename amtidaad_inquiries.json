@@ -1147,7 +1147,7 @@
       "securedValue": 10500,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:39:27.208Z"
+      "lastUpdatedAt": "2026-12-28T10:14:46.131Z"
     },
     {
       "id": "INQ-0440",
@@ -11041,6 +11041,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0441",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:14:46.131Z"
+    },
+    {
       "inquiryId": "INQ-0482",
       "action": "edited",
       "from": null,
@@ -15530,15 +15539,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-17T12:21:55.331Z"
-    },
-    {
-      "inquiryId": "INQ-0283",
-      "action": "created",
-      "from": null,
-      "to": "new",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-17T12:18:40.631Z"
     }
   ]
 }
