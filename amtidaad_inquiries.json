@@ -9665,8 +9665,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:06:54.359Z"
         },
         {
           "date": "2027-01-01",
@@ -9689,7 +9691,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "NVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quoted by Angelika",
       "quotNo": "9463",
@@ -9697,7 +9699,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:24:08.853Z"
+      "lastUpdatedAt": "2026-12-28T11:06:54.359Z"
     },
     {
       "id": "INQ-0081",
@@ -11587,6 +11589,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0082",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:06:54.359Z"
+    },
     {
       "inquiryId": "INQ-0081",
       "action": "edited",
@@ -16074,15 +16085,6 @@
       "action": "status_change",
       "from": "new",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T09:57:34.025Z"
-    },
-    {
-      "inquiryId": "INQ-0278",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T09:57:34.025Z"
