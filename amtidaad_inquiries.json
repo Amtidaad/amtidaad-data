@@ -6416,9 +6416,10 @@
       "location": "Business Bay",
       "service": "Other",
       "source": "WhatsApp",
-      "assigned": "BD Executive",
+      "assigned": "Estimation Team",
       "status": "quotation",
       "quotDate": "2026-09-18",
+      "followups": [],
       "followup": "",
       "scope": "New System Installation",
       "remarks": "Quotation prepared by Gary & shared to client by Shamsa/revised quotation shared by reshmi (original SO 9743)",
@@ -6427,7 +6428,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-09-18T13:28:59.636Z"
+      "lastUpdatedAt": "2026-12-28T11:02:17.385Z"
     },
     {
       "id": "INQ-0217",
@@ -11563,6 +11564,15 @@
   ],
   "auditLog": [
     {
+      "inquiryId": "INQ-0218",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:02:17.385Z"
+    },
+    {
       "inquiryId": "INQ-0288",
       "action": "edited",
       "from": null,
@@ -16052,15 +16062,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T04:42:38.155Z"
-    },
-    {
-      "inquiryId": "INQ-0310",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T04:40:57.087Z"
     }
   ]
 }
