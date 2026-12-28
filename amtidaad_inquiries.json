@@ -7753,13 +7753,13 @@
       "followups": [],
       "followup": "",
       "scope": "GROSVENOR BUSINESS TOWER - REQUEST FOR PROPOSAL - FIRE FIGHTING AND CENTRAL BATTERY SYSTEM RECTIFICATION",
-      "remarks": "Inquiry forwarded by Shamsa /not quoted from our end",
-      "quotNo": null,
-      "quotValue": null,
+      "remarks": "Correct SO No. S09265\nInquiry forwarded by Shamsa /not quoted from our end",
+      "quotNo": "9265",
+      "quotValue": 42735,
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:41:35.248Z"
+      "lastUpdatedAt": "2026-12-28T10:31:09.897Z"
     },
     {
       "id": "INQ-0154",
@@ -11460,6 +11460,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0155",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:31:09.897Z"
+    },
     {
       "inquiryId": "INQ-0153",
       "action": "status_change",
@@ -15947,15 +15956,6 @@
       "action": "status_change",
       "from": "lost",
       "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-22T07:54:59.556Z"
-    },
-    {
-      "inquiryId": "INQ-0244",
-      "action": "edited",
-      "from": null,
-      "to": null,
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-22T07:54:59.556Z"
