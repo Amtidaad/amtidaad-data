@@ -7504,8 +7504,10 @@
       "followups": [
         {
           "date": "2026-12-28",
-          "note": "",
-          "done": false
+          "note": "EMAS sent list to client, waiting for response",
+          "done": true,
+          "doneBy": "Admin",
+          "doneAt": "2026-12-28T11:03:20.686Z"
         },
         {
           "date": "2027-01-01",
@@ -7528,7 +7530,7 @@
           "done": false
         }
       ],
-      "followup": "2026-12-28",
+      "followup": "2027-01-01",
       "scope": "BARTON HOUSE 1 - INVITATION TO TENDER FOR 2026 to 2028 - SPECIALIZED SERVICES  - FIRE ALARM & FIRE FIGHTING SYSTEMS",
       "remarks": "Quotation shared by Gary",
       "quotNo": "9638",
@@ -7536,7 +7538,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-28T10:32:44.588Z"
+      "lastUpdatedAt": "2026-12-28T11:03:20.686Z"
     },
     {
       "id": "INQ-0168",
@@ -11563,6 +11565,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0169",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T11:03:20.686Z"
+    },
     {
       "inquiryId": "INQ-0218",
       "action": "edited",
@@ -16053,15 +16064,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-24T04:51:00.169Z"
-    },
-    {
-      "inquiryId": "INQ-0311",
-      "action": "created",
-      "from": null,
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-24T04:42:38.155Z"
     }
   ]
 }
