@@ -8559,8 +8559,34 @@
       "assigned": "BD Executive",
       "status": "lost",
       "quotDate": "",
-      "followups": [],
-      "followup": "",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-01",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-05",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-09",
+          "note": "",
+          "done": false
+        },
+        {
+          "date": "2027-01-13",
+          "note": "",
+          "done": false
+        }
+      ],
+      "followup": "2026-12-28",
       "scope": "GLITZ 3 - REQUEST FOR PROPOSAL - RECTIFICATION OF FIRE FIGHTING EQUIPMENTS",
       "remarks": "assigned to Gary / survey done by Gary however proper detail or scope was not provided - quotation was not shared",
       "quotNo": null,
@@ -8568,7 +8594,7 @@
       "securedValue": null,
       "createdBy": "Admin",
       "lastUpdatedBy": "Admin",
-      "lastUpdatedAt": "2026-12-25T12:42:36.607Z"
+      "lastUpdatedAt": "2026-12-28T10:25:32.693Z"
     },
     {
       "id": "INQ-0118",
@@ -11382,6 +11408,15 @@
     }
   ],
   "auditLog": [
+    {
+      "inquiryId": "INQ-0119",
+      "action": "edited",
+      "from": null,
+      "to": null,
+      "remarks": "",
+      "user": "Admin",
+      "timestamp": "2026-12-28T10:25:32.694Z"
+    },
     {
       "inquiryId": "INQ-0113",
       "action": "edited",
@@ -15872,15 +15907,6 @@
       "remarks": "",
       "user": "Admin",
       "timestamp": "2026-09-21T12:04:19.146Z"
-    },
-    {
-      "inquiryId": "INQ-0283",
-      "action": "status_change",
-      "from": "new",
-      "to": "quotation",
-      "remarks": "",
-      "user": "Admin",
-      "timestamp": "2026-09-21T04:52:17.241Z"
     }
   ]
 }
